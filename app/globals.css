@@ -1,0 +1,4 @@
+@import "tailwindcss";
+:root { --navy:#071427; --indigo:#123A63; --muted-blue:#2F5F8F; --ivory:#F7F3EA; --parchment:#EFE7D6; --charcoal:#1F2933; --muted:#6B7280; --line:rgba(7,20,39,0.12); }
+body{background:linear-gradient(145deg,#f7f3ea 0%,#efe7d6 100%);color:var(--charcoal);font-family:Inter,ui-sans-serif,system-ui,sans-serif;}
+h1,h2,h3,h4{font-family:Georgia,Cambria,"Times New Roman",serif;color:var(--navy)}

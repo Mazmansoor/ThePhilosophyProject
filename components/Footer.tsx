@@ -1,0 +1,2 @@
+import Link from 'next/link';import { BrandMark, Container } from './ui';
+export default function Footer(){return <footer className='mt-16 border-t border-[var(--line)] py-10'><Container><div className='space-y-4 text-sm'><BrandMark/><p>Old questions. Modern pressure. Clearer living.</p><div className='flex gap-4'>{['book','course','membership','about'].map(i=><Link href={`/${i}`} key={i} className='capitalize'>{i}</Link>)}</div><p>© 2026 Mansoor. All rights reserved.</p></div></Container></footer>}
