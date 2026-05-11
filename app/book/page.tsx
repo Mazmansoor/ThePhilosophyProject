@@ -1,0 +1,2 @@
+import { Button, Container, Section } from '@/components/ui';
+export default function Page(){return <Container><Section><h1>Old Questions for Modern Lives</h1><p>The book behind The Philosophy Project.</p><p className='mt-4'>The book is the source text for the course... This is not philosophy as ornament. It is philosophy as return.</p><div className='my-6 rounded border border-dashed border-[var(--line)] p-8'>Book cover image placeholder</div><Button href='/course'>Join the Living Course</Button></Section></Container>}

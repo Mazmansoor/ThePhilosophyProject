@@ -1,0 +1,2 @@
+import { Container, Section } from '@/components/ui';
+export default function Page(){return <Container><Section><h1>Member Login</h1><form className='mt-6 max-w-md space-y-3'><input className='w-full rounded border p-2' placeholder='Email'/><input className='w-full rounded border p-2' placeholder='Password' type='password'/><button className='rounded bg-[var(--navy)] px-4 py-2 text-[var(--ivory)]'>Login</button></form><p className='mt-3 text-sm'>Member login will be connected to Supabase Auth.</p></Section></Container>}

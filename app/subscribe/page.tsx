@@ -1,0 +1,1 @@
+export default function Page(){return <main className='mx-auto max-w-3xl p-6'><h1>Subscribe</h1><p>Checkout placeholder.</p><p className='text-sm'>TODO: Connect Stripe checkout session and webhook sync.</p></main>}
